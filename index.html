@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tastii'z — Flavor-First Genetics</title>
+  <meta name="description" content="Tastii'z Drop 01. Flavor-first genetics built for the loud. Limited release coming soon.">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@300;400;500;600;700&family=Orbitron:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Age Gate Modal -->
+  <div class="age-gate" id="ageGate" role="dialog" aria-modal="true" aria-labelledby="ageTitle">
+    <div class="age-gate__backdrop"></div>
+    <div class="age-gate__card">
+      <div class="age-gate__logo">
+        <img src="logo.png" alt="Tastii'z" id="ageLogo">
+        <div class="age-gate__logo-fallback" id="ageLogoFallback">
+          <span class="tastii-logo">Tastii'z</span>
+        </div>
+      </div>
+      
+      <h1 id="ageTitle" class="age-gate__title">Are You 21 or Older?</h1>
+      <p class="age-gate__text">This site contains cannabis-related content intended for adults 21+ only.</p>
+      
+      <div class="age-gate__actions">
+        <button class="btn btn--primary btn--lg" id="enterBtn">
+          <span>Yes, I'm 21+</span>
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+            <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <a href="https://www.google.com" class="btn btn--ghost btn--lg" rel="nofollow noopener">No, Exit Site</a>
+      </div>
+      
+      <p class="age-gate__legal">
+        By entering, you confirm you are of legal age in your jurisdiction and agree to our Terms of Use.
+      </p>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="mainNav">
+    <div class="nav__container">
+      <a href="#hero" class="nav__brand">
+        <div class="nav__logo">
+          <img src="logo.png" alt="Tastii'z" class="nav__logo-img" id="navLogo">
+          <span class="nav__logo-dot"></span>
+          <span class="tastii-logo" id="navLogoText">Tastii'z</span>
+        </div>
+      </a>
+      
+      <div class="nav__links">
+        <a href="#strains" class="nav__link">Strains</a>
+        <a href="#about" class="nav__link">Drop 01</a>
+        <a href="#contact" class="nav__link">Contact</a>
+      </div>
+      
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="mobile-menu__inner">
+      <a href="#strains" class="mobile-menu__link">Strains</a>
+      <a href="#about" class="mobile-menu__link">Drop 01</a>
+      <a href="#contact" class="mobile-menu__link">Contact</a>
+    </div>
+  </div>
+
+  <main>
+    <!-- Hero Section with Banner -->
+    <section class="hero" id="hero">
+      <div class="hero__banner">
+        <img src="skyline.png" alt="Tastii'z Drop 01" class="hero__banner-img">
+        <div class="hero__banner-overlay"></div>
+      </div>
+      
+      <div class="hero__grid"></div>
+      
+      <div class="hero__content">
+        <div class="hero__container">
+          <div class="hero__badge" data-aos="fade-up">
+            <span class="badge-dot"></span>
+            <span>DROP 01 • COMING SOON</span>
+          </div>
+          
+          <h1 class="hero__title" data-aos="fade-up" data-aos-delay="100">
+            Flavor-First<br>
+            <span class="gradient-text">Genetics</span>
+          </h1>
+          
+          <p class="hero__subtitle" data-aos="fade-up" data-aos-delay="200">
+            Built for the loud. Pre-launch exclusive access.<br>
+            Get first notice when Tastiiz hits shelves.
+          </p>
+          
+          <form class="hero__form" id="dropForm" data-aos="fade-up" data-aos-delay="300">
+            <div class="input-group">
+              <input 
+                type="email" 
+                name="email" 
+                placeholder="Enter your email" 
+                required 
+                autocomplete="email"
+                class="input input--hero"
+              >
+              <button type="submit" class="btn btn--primary">
+                <span>Join Waitlist</span>
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                  <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+            </div>
+          </form>
+          
+          <div class="hero__meta" data-aos="fade-up" data-aos-delay="400">
+            <div class="meta-pill">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <path d="M8 14C11.3137 14 14 11.3137 14 8C14 4.68629 11.3137 2 8 2C4.68629 2 2 4.68629 2 8C2 11.3137 4.68629 14 8 14Z" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M8 5V8L10 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+              <span>21+ Only</span>
+            </div>
+            <div class="meta-pill">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <path d="M14 8C14 11.3137 11.3137 14 8 14C4.68629 14 2 11.3137 2 8C2 4.68629 4.68629 2 8 2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                <path d="M14 4L8 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+              <span>No Online Sales</span>
+            </div>
+            <div class="meta-pill">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <path d="M3 8L6 11L13 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span>Lab Tested</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="hero__particles"></div>
+    </section>
+
+    <!-- Strain Lineup -->
+    <section class="strains" id="strains">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <div class="section-badge">
+            <span class="badge-dot"></span>
+            <span>THE LINEUP</span>
+          </div>
+          <h2 class="section-title">
+            Six Strains.<br>
+            <span class="gradient-text">Infinite Flavor</span>
+          </h2>
+          <p class="section-subtitle">
+            A preview of Drop 01. Full strain specs and COAs released closer to launch.
+          </p>
+        </div>
+        
+        <div class="strain-grid" id="strainGrid">
+          <!-- Cards injected by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- About / Drop Info -->
+    <section class="about" id="about">
+      <div class="about__bg"></div>
+      <div class="container">
+        <div class="about__grid">
+          <div class="about__content" data-aos="fade-right">
+            <div class="section-badge">
+              <span class="badge-dot"></span>
+              <span>DROP 01</span>
+            </div>
+            <h2 class="about__title">
+              Limited<br>
+              <span class="gradient-text">Distribution</span>
+            </h2>
+            <p class="about__text">
+              Tastii'z is launching with exclusive retail partnerships across select markets. 
+              Every strain is lab-tested with full COAs available on request.
+            </p>
+            
+            <div class="about__features">
+              <div class="feature-item">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <path d="M9 12L11 14L15 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z" stroke="currentColor" stroke-width="2"/>
+                </svg>
+                <span>Full Lab Testing & COAs</span>
+              </div>
+              <div class="feature-item">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <path d="M9 12L11 14L15 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z" stroke="currentColor" stroke-width="2"/>
+                </svg>
+                <span>Pre-Launch Demand List</span>
+              </div>
+              <div class="feature-item">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <path d="M9 12L11 14L15 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z" stroke="currentColor" stroke-width="2"/>
+                </svg>
+                <span>Wholesale Inquiries Open</span>
+              </div>
+            </div>
+          </div>
+          
+          <div class="about__form-wrapper" data-aos="fade-left">
+            <div class="contact-card">
+              <h3 class="contact-card__title">Retail / Wholesale</h3>
+              <p class="contact-card__subtitle">Interested in carrying Tastii'z? Send us a message.</p>
+              
+              <form class="contact-form" id="wholesaleForm">
+                <div class="form-group">
+                  <input 
+                    type="text" 
+                    name="name" 
+                    placeholder="Name / Company" 
+                    required 
+                    class="input"
+                  >
+                </div>
+                
+                <div class="form-group">
+                  <input 
+                    type="email" 
+                    name="email" 
+                    placeholder="Email Address" 
+                    required 
+                    class="input"
+                  >
+                </div>
+                
+                <div class="form-group">
+                  <textarea 
+                    name="message" 
+                    placeholder="City / State + what you're looking for" 
+                    rows="4" 
+                    required 
+                    class="input textarea"
+                  ></textarea>
+                </div>
+                
+                <button type="submit" class="btn btn--primary btn--block">
+                  <span>Send Message</span>
+                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                    <path d="M18 2L9 11" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    <path d="M18 2L12 18L9 11L2 8L18 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+                
+                <p class="form-note">
+                  Demo form only. Connect to backend (Formspree, etc.) for production.
+                </p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="section-header section-header--center" data-aos="fade-up">
+          <div class="section-badge">
+            <span class="badge-dot"></span>
+            <span>GET IN TOUCH</span>
+          </div>
+          <h2 class="section-title">
+            Let's <span class="gradient-text">Connect</span>
+          </h2>
+          <p class="section-subtitle">
+            Press inquiries, collaborations, and retail partnerships.
+          </p>
+        </div>
+        
+        <div class="contact-grid" data-aos="fade-up" data-aos-delay="100">
+          <div class="contact-item">
+            <div class="contact-item__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M4 4H20C21.1 4 22 4.9 22 6V18C22 19.1 21.1 20 20 20H4C2.9 20 2 19.1 2 18V6C2 4.9 2.9 4 4 4Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M22 6L12 13L2 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="contact-item__title">Email</h3>
+            <p class="contact-item__text">hello@tastiiz.com</p>
+          </div>
+          
+          <div class="contact-item">
+            <div class="contact-item__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M23 3C23 3 20.5 5.5 17 8.5C13.5 11.5 12 12 12 12C12 12 10.5 11.5 7 8.5C3.5 5.5 1 3 1 3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <path d="M1 11C1 11 3.5 13.5 7 16.5C10.5 19.5 12 20 12 20C12 20 13.5 19.5 17 16.5C20.5 13.5 23 11 23 11" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="contact-item__title">Social</h3>
+            <p class="contact-item__text">@tastiiz</p>
+          </div>
+          
+          <div class="contact-item">
+            <div class="contact-item__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="contact-item__title">Legal</h3>
+            <p class="contact-item__text">21+ • No Medical Claims</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__content">
+          <div class="footer__brand">
+            <span class="tastii-logo tastii-logo--lg">Tastii'z</span>
+            <p class="footer__tagline">Flavor-first genetics. Built for the loud.</p>
+          </div>
+          
+          <div class="footer__legal">
+            <p>
+              © <span id="year"></span> Tastii'z. All rights reserved.
+            </p>
+            <p>
+              This website is for informational purposes only. Products are intended for adults 21+ where legal. 
+              Do not operate vehicles while impaired.
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
